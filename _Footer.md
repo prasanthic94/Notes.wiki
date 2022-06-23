@@ -36,4 +36,8 @@ All the work we mentioned above are automatically handled by generators in Pytho
 A class method can access or modify the class state while a static method can't access or modify it.
 
 # Special Method using classes:
+Python - Magic or Dunder Methods.
+Magic methods in Python are the special methods that start and end with the double underscores.
+
+# Property Decorators - Getters, Setters, and Deleters
 
