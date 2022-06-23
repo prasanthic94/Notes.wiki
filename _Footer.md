@@ -1,3 +1,2 @@
 # Python Notes
 
-video notes
