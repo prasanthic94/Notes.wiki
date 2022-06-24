@@ -40,4 +40,5 @@ Python - Magic or Dunder Methods.
 Magic methods in Python are the special methods that start and end with the double underscores.
 
 # Property Decorators - Getters, Setters, and Deleters
-
+If no arguments are given, property() returns a base property attribute that doesn't contain any getter, setter or deleter.
+If doc isn't provided, property() takes the docstring of the getter function.
